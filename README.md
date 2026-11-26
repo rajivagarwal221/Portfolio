@@ -2,6 +2,8 @@
 
 A premium, immersive 3D portfolio website built with **Next.js 14**, **React Three Fiber**, **Framer Motion**, and **GSAP**. Features cinematic scroll animations, real-time 3D scenes, glassmorphism UI, and a magnetic custom cursor.
 
+> This is the earlier 3D portfolio. The current, live site is [Personal-Portfolio](https://github.com/rajivagarwal221/Personal-Portfolio) ([rajiv-agarwal-portfolio.vercel.app](https://rajiv-agarwal-portfolio.vercel.app/)).
+
 ## ✨ Features
 
 - **Real-time 3D** — Particle fields, floating geometry, and interactive avatar via React Three Fiber
@@ -27,6 +29,9 @@ A premium, immersive 3D portfolio website built with **Next.js 14**, **React Thr
 ## 🚀 Getting Started
 
 ```bash
+git clone https://github.com/rajivagarwal221/Portfolio.git
+cd Portfolio
+
 # Install dependencies
 npm install
 
@@ -42,12 +47,13 @@ Open [http://localhost:3000](http://localhost:3000) to view.
 ## 📁 Structure
 
 ```
-portfolio-3d/
+Portfolio/
 ├── app/             # Next.js app directory
 ├── components/      # Reusable UI + 3D components
 ├── sections/        # Page sections (Hero, About, Skills, etc.)
 ├── data/            # JSON data files
-└── public/          # Static assets
+├── public/          # Static assets
+└── remove-bg.mjs    # helper to cut out the hero portrait background
 ```
 
 ## 📝 Customization
